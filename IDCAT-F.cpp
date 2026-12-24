@@ -1,6 +1,4 @@
-// IDCAT-F: empties %TEMP%, Windows\Temp and Windows\Prefetch.
-// MSVC:  cl /O2 /EHsc /std:c++17 IDCAT-F.cpp
-// MinGW: g++ -O2 -std=c++17 -municode -static -s IDCAT-F.cpp -o IDCAT-F.exe -lshell32 -ladvapi32
+// hooolyy vibecode 🤣🫱
 #ifndef UNICODE
 #define UNICODE
 #define _UNICODE
