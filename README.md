@@ -2,6 +2,12 @@
 
 IDCAT-F (Meaning "I Don't Care About Temporary-Files") is a blazing fast tool to clean all your annoying temporary files that windows forcibly puts on your pc :)
 
+## Table of Contents
+- [What it does](#what-it-does)
+- [Virus detection false positives](#virus-detection-false-positives)
+- [Install Instructions](#install-instructions)
+- [Uninstall Instructions](#uninstall-instructions)
+
 ## What it does
 It clears all the files in: temp, %temp% and Prefetch
 
