@@ -6,6 +6,11 @@ IDCAT-F (Meaning "I Don't Care About Temporary-Files") is a blazing fast tool to
 It clears all the files in: temp, %temp% and Prefetch
 Nothing more :)
 
+## Virus detection false positives
+Some antivirus engines may flag IDCAT-F as malware due to it clearing parts of the filesystem (like its supposed to)
+IDCAT-F is NOT malware and these are false positives. The code is opensource and can be viewed right here (THIS IS THE ONLY OFFICIAL REPOSITORY)
+If you get flagged, check the hashes I've provided against the file and see if they're the same.
+
 ## Install Instructions
 1. Download the latest release from the [releases page](https://github.com/meteorbee/IDCAT-F/releases)
 2. If you downloaded the installer, run the installer and go through it, if you downloaded the standalone build, just run it!
