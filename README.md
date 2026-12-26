@@ -4,11 +4,14 @@ IDCAT-F (Meaning "I Don't Care About Temporary-Files") is a blazing fast tool to
 
 ## What it does
 It clears all the files in: temp, %temp% and Prefetch
+
 Nothing more :)
 
 ## Virus detection false positives
 Some antivirus engines may flag IDCAT-F as malware due to it clearing parts of the filesystem (like its supposed to)
+
 IDCAT-F is NOT malware and these are false positives. The code is opensource and can be viewed right here (THIS IS THE ONLY OFFICIAL REPOSITORY)
+
 If you get flagged, check the hashes I've provided against the file and see if they're the same.
 
 Here is the [Virustotal Analysis](https://www.virustotal.com/gui/file/d7f7ad0db4b1949744fb075de6b5a02dbbaa403cb54c6a89019d9420a1dd5798)
