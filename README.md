@@ -11,6 +11,8 @@ Some antivirus engines may flag IDCAT-F as malware due to it clearing parts of t
 IDCAT-F is NOT malware and these are false positives. The code is opensource and can be viewed right here (THIS IS THE ONLY OFFICIAL REPOSITORY)
 If you get flagged, check the hashes I've provided against the file and see if they're the same.
 
+Here is the [Virustotal Analysis](https://www.virustotal.com/gui/file/d7f7ad0db4b1949744fb075de6b5a02dbbaa403cb54c6a89019d9420a1dd5798)
+
 ## Install Instructions
 1. Download the latest release from the [releases page](https://github.com/meteorbee/IDCAT-F/releases)
 2. If you downloaded the installer, run the installer and go through it, if you downloaded the standalone build, just run it!
